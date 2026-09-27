@@ -1,0 +1,6 @@
+{
+  "name": "ATHLETEOS",
+  "description": "AI-powered sports performance intelligence platform for elite coaching, athlete readiness tracking, and actionable workload analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
